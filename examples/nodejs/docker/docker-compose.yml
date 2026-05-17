@@ -1,0 +1,28 @@
+version: "3.8"
+
+services:
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile.worker
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    ports:
+      - "4321:4321"
+    restart: always
+    volumes:
+      - session-data:/app/session-state
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    environment:
+      - CLI_URL=worker:4321
+    depends_on:
+      - worker
+    ports:
+      - "3000:3000"
+
+volumes:
+  session-data:

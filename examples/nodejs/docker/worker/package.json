@@ -1,0 +1,13 @@
+{
+  "name": "claude-docker-worker",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "server.mjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1.0"
+  }
+}

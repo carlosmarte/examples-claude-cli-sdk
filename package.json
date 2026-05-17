@@ -1,0 +1,33 @@
+{
+  "name": "examples-claude-cli-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Worked examples for @anthropic-ai/claude-agent-sdk — Node ESM ports of the GitHub Copilot SDK examples.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "ex:hello":            "node examples/nodejs/simple-sdk/01-hello-world.mjs",
+    "ex:multi-turn":       "node examples/nodejs/simple-sdk/02-multi-turn-conversation.mjs",
+    "ex:streaming":        "node examples/nodejs/simple-sdk/03-streaming-deltas.mjs",
+    "ex:explain":          "node examples/nodejs/simple-sdk/04-explain-code-file.mjs",
+    "ex:commit-msg":       "node examples/nodejs/simple-sdk/05-commit-message-from-diff.mjs",
+    "ex:shutdown":         "node examples/nodejs/simple-sdk/06-graceful-shutdown.mjs",
+    "ex:proxy":            "node examples/nodejs/simple-sdk/07-https-proxy.mjs",
+    "ex:proxy-encode":     "node examples/nodejs/simple-sdk/08-url-encoded-credentials.mjs",
+    "ex:proxy-preflight":  "node examples/nodejs/simple-sdk/09-proxy-preflight.mjs",
+    "ex:proxy-required":   "node examples/nodejs/simple-sdk/10-fail-fast-no-proxy-creds.mjs",
+    "ex:keychain":         "node examples/nodejs/simple-sdk/11-keychain-anthropic-key.mjs",
+    "scan:tokens":         "node examples/nodejs/oauth/scan-token.mjs",
+    "dk:store-token":      "node examples/nodejs/docker/tests/01-keychain-store-token.mjs",
+    "dk:load-token":       "node examples/nodejs/docker/tests/02-keychain-load-token.mjs",
+    "dk:up":               "node examples/nodejs/docker/tests/03-compose-up-with-injected-key.mjs",
+    "dk:worker-reachable": "node examples/nodejs/docker/tests/04-worker-reachable.mjs",
+    "dk:e2e":              "node examples/nodejs/docker/tests/05-api-end-to-end.mjs",
+    "dk:down":             "node examples/nodejs/docker/tests/06-compose-down.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1.0"
+  }
+}
